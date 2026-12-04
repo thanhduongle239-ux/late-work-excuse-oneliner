@@ -24,6 +24,7 @@ def main():
         f.write(LINE)
     # Confirm the line fits the 199-char gate before the judge sees it.
     assert 1 <= len(LINE) <= 199, f"line is {len(LINE)} chars"
+    assert len(LINE) == 98, f"expected 98 chars, got {len(LINE)}"
     print(f"Wrote {len(LINE)} chars to {path}")
 
 if __name__ == "__main__":
